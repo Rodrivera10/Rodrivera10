@@ -1,16 +1,15 @@
 <div align="center">
 
 ```
-ooooooooo.     .oooooo.   oooo    oooo 
-`888   `Y88.  d8P'  `Y8b  `888   .8P'  
- 888   .d88' 888      888  888  d8'    
- 888ooo88P'  888      888  88888[      
- 888`88b.    888      888  888`88b.    
- 888  `88b.  `88b    d88'  888  `88b.  
-o888o  o888o  `Y8bood8P'  o888o  o888o 
+██████╗  ██████╗ ██████╗ ██████╗ ██╗ ██████╗  ██████╗
+██╔══██╗██╔═══██╗██╔══██╗██╔══██╗██║██╔════╝ ██╔═══██╗
+██████╔╝██║   ██║██║  ██║██████╔╝██║██║  ███╗██║   ██║
+██╔══██╗██║   ██║██║  ██║██╔══██ ██║██║   ██║██║   ██║
+██║  ██║╚██████╔╝██████╔╝██║  ██║██║╚██████╔╝╚██████╔╝
+╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝ ╚═════╝  ╚═════╝
 ```
 
-### `< Future Computer Science Engineer />` — Universidad del Valle de Guatemala
+### `< Future Computer Science Engineer />` - Universidad del Valle de Guatemala - Present
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Specializing+in+Cybersecurity+%F0%9F%94%90;Passionate+about+security+%26+software+dev;Always+learning%2C+always+building...;Ethical+hacking+%7C+Secure+systems+%7C+Clean+code)](https://git.io/typing-svg)
 
@@ -18,7 +17,7 @@ o888o  o888o  `Y8bood8P'  o888o  o888o
 
 ---
 
-## About Me
+##  About Me
 
 ```bash
 ┌──(rodrigo㉿kali)-[~]
@@ -44,13 +43,14 @@ o888o  o888o  `Y8bood8P'  o888o  o888o
 
   → Currently diving deep into ethical hacking & secure systems
   → Open to collaborate on interesting projects
-  → Ask me about cybersecurity, Sports or Business
+  → Ask me about cybersecurity, Sports or Bussines
 
 ┌──(rodrigo㉿kali)-[~]
 └─$ █
 ```
 
 ---
+
 
 ## Tech Stack
 
@@ -87,16 +87,6 @@ o888o  o888o  `Y8bood8P'  o888o  o888o
 
 ---
 
-## Stats
-
-<div align="center">
-
-![Metrics](https://raw.githubusercontent.com/Rodrivera10/Rodrivera10/main/metrics.svg)
-
-</div>
-
----
-
 ## Cybersecurity Roadmap
 
 ```
@@ -117,7 +107,7 @@ o888o  o888o  `Y8bood8P'  o888o  o888o
 
 ---
 
-## Connect
+## 🌐 Connect with Me
 
 <div align="center">
 
