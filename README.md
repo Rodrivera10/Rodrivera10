@@ -4,7 +4,7 @@
 ██████╗  ██████╗ ██████╗ ██████╗ ██╗ ██████╗  ██████╗
 ██╔══██╗██╔═══██╗██╔══██╗██╔══██╗██║██╔════╝ ██╔═══██╗
 ██████╔╝██║   ██║██║  ██║██████╔╝██║██║  ███╗██║   ██║
-██╔══██╗██║   ██║██║  ██║██╔══██╗██║██║   ██║██║   ██║
+██╔══██╗██║   ██║██║  ██║██╔══██╗zzzzz██║██║   ██║██║   ██║
 ██║  ██║╚██████╔╝██████╔╝██║  ██║██║╚██████╔╝╚██████╔╝
 ╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝ ╚═════╝  ╚═════╝
 ```
@@ -19,28 +19,38 @@
 
 ## 👾 About Me
 
-```python
-class RodrigoRivera:
-    def __init__(self):
-        self.name        = "Rodrigo Rivera"
-        self.alias       = "Rodrivera10"
-        self.location    = "Guatemala 🇬🇹"
-        self.focus       = ["Cybersecurity", "Software Development"]
-        self.languages   = ["Java", "Python", "JavaScript", "TypeScript",
-                            "Elixir", "C/C++", "HTML/CSS", "SQL"]
-        self.tools       = ["Kali Linux", "Wireshark", "Git", "VS Code",
-                            "Linux", "MySQL"]
-        self.currently   = "Diving deep into ethical hacking & secure systems"
-        self.goal        = "Build secure software and protect digital infrastructure"
+```bash
+┌──(rodrigo㉿kali)-[~]
+└─$ whoami --verbose
 
-    def greet(self):
-        return "Hey! Welcome to my profile 👋 — feel free to explore."
+  name      →  Rodrigo Rivera
+  alias     →  ROK
+  location  →  Guatemala City, GT
+  studying  →  Computer Science · Cybersecurity specialization
+  goal      →  Build secure systems · Protect digital infrastructure
 
-me = RodrigoRivera()
-print(me.greet())
+┌──(rodrigo㉿kali)-[~]
+└─$ cat hobbies.txt
+
+  ♟  Chess          — strategy & patience
+  💼  Business       — entrepreneurial mindset
+  🏃  Running        — clearing the mind
+  🏊  Swimming       — discipline & endurance
+  📖  Learning       — always something new
+
+┌──(rodrigo㉿kali)-[~]
+└─$ echo $STATUS
+
+  → Currently diving deep into ethical hacking & secure systems
+  → Open to collaborate on interesting projects
+  → Ask me about cybersecurity, Java or Elixir
+
+┌──(rodrigo㉿kali)-[~]
+└─$ █
 ```
 
 ---
+
 
 ## 🛠️ Tech Stack
 
