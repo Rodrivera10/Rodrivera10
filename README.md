@@ -87,26 +87,6 @@
 
 ---
 
-## Cybersecurity Roadmap
-
-```
-┌──────────────────────────────────────────────────────┐
-│              CYBERSECURITY ROADMAP 2026              │
-├──────────────────────────────────────────────────────┤
-│  [✓] Object-Oriented Programming fundamentals       │
-│  [✓] Data structures & functional programming       │
-│  [✓] Networking basics                              │
-│  [→] Linux & command-line proficiency               │
-│  [→] Applied cryptography                           │
-│  [→] Ethical hacking & penetration testing          │
-│  [ ] Web application security (OWASP Top 10)        │
-│  [ ] Digital forensics & incident response          │
-│  [ ] Security certifications (CEH / CompTIA Sec+)   │
-└──────────────────────────────────────────────────────┘
-```
-
----
-
 ## 🌐 Connect with Me
 
 <div align="center">
