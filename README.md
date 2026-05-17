@@ -1,15 +1,16 @@
 <div align="center">
 
 ```
-██████╗  ██████╗ ██████╗ ██████╗ ██╗ ██████╗  ██████╗
-██╔══██╗██╔═══██╗██╔══██╗██╔══██╗██║██╔════╝ ██╔═══██╗
-██████╔╝██║   ██║██║  ██║██████╔╝██║██║  ███╗██║   ██║
-██╔══██╗██║   ██║██║  ██║██╔══██╗zzzzz██║██║   ██║██║   ██║
-██║  ██║╚██████╔╝██████╔╝██║  ██║██║╚██████╔╝╚██████╔╝
-╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝ ╚═════╝  ╚═════╝
+ooooooooo.     .oooooo.   oooo    oooo 
+`888   `Y88.  d8P'  `Y8b  `888   .8P'  
+ 888   .d88' 888      888  888  d8'    
+ 888ooo88P'  888      888  88888[      
+ 888`88b.    888      888  888`88b.    
+ 888  `88b.  `88b    d88'  888  `88b.  
+o888o  o888o  `Y8bood8P'  o888o  o888o 
 ```
 
-### `< Rodrigo Rivera />` — Future Computer Science Engineer
+### `< Future Computer Science Engineer />` — Universidad del Valle de Guatemala
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Specializing+in+Cybersecurity+%F0%9F%94%90;Passionate+about+security+%26+software+dev;Always+learning%2C+always+building...;Ethical+hacking+%7C+Secure+systems+%7C+Clean+code)](https://git.io/typing-svg)
 
@@ -17,7 +18,7 @@
 
 ---
 
-## 👾 About Me
+## About Me
 
 ```bash
 ┌──(rodrigo㉿kali)-[~]
@@ -43,7 +44,7 @@
 
   → Currently diving deep into ethical hacking & secure systems
   → Open to collaborate on interesting projects
-  → Ask me about cybersecurity, Java or Elixir
+  → Ask me about cybersecurity, Sports or Business
 
 ┌──(rodrigo㉿kali)-[~]
 └─$ █
@@ -51,8 +52,7 @@
 
 ---
 
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -87,24 +87,17 @@
 
 ---
 
-## 📊 GitHub Statistics
+## Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rodrivera10&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rodrivera10&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Rodrivera10&theme=terminal&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41)](https://git.io/streak-stats)
+![Metrics](https://raw.githubusercontent.com/Rodrivera10/Rodrivera10/main/metrics.svg)
 
 </div>
 
 ---
 
-## 🔐 Cybersecurity Roadmap
+## Cybersecurity Roadmap
 
 ```
 ┌──────────────────────────────────────────────────────┐
@@ -124,7 +117,7 @@
 
 ---
 
-## 🌐 Connect with Me
+## Connect
 
 <div align="center">
 
